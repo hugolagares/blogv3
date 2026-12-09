@@ -32,7 +32,7 @@ footer{background:var(--ink);color:#aebbc2;padding:38px 0}.footer{display:flex;j
 @media(max-width:900px){.menu{display:none}.hamb{display:block}.hero-grid,.intro-grid,.manifest-grid,.people-grid,.curation-box,.speak-box,.career-grid,.contact-grid{grid-template-columns:1fr;gap:42px}.hero{min-height:auto}.hero-grid{padding:55px 0}.hero-photo{max-width:520px;transform:none}.photo-caption{left:15px}.insight-grid{grid-template-columns:1fr}.card.big{padding-right:0}.projects-grid{grid-template-columns:1fr}.topics{border-left:0;border-top:1px solid rgba(255,255,255,.2);padding:25px 0 0}.section-top{align-items:start;flex-direction:column}.curation-box,.speak-box{padding:35px 25px}.wrap{width:min(100% - 30px,1160px)}}
 @media(max-width:560px){.hero h1{font-size:3.2rem}.hero-copy{font-size:1rem}.hero-note{flex-wrap:wrap}.hero-note span{display:none}.intro,.insights,.projects,.speaking{padding:75px 0}.manifest,.people,.contact{padding:75px 0}.footer{flex-direction:column;align-items:flex-start}}
 @media(max-width:900px){.menu.open{display:flex;position:absolute;top:74px;left:0;right:0;background:var(--paper);padding:20px;flex-direction:column;align-items:flex-start}} section[id]{scroll-margin-top:90px}</style>
-</head>
+<script defer src="/analytics.js"></script></head>
 <body>
 <header><div class="wrap nav"><a class="brand" href="#top"><span class="mark">HL</span><span><strong>Hugo Lagares</strong><small>Viagens & Negócios</small></span></a><nav class="menu"><a href="/artigos/">Artigos &amp; Insights</a><a href="#pessoas">Pessoas</a><a href="#projetos">Projetos</a><a href="#trajetoria">Trajetória</a><a href="#palestras">Palestras</a><a class="nav-cta" href="#contato">Vamos conversar</a></nav><button class="hamb" onclick="document.querySelector('.menu').classList.toggle('open')" aria-label="Abrir menu">☰</button></div></header>
 <main id="top">
@@ -64,6 +64,7 @@ footer{background:var(--ink);color:#aebbc2;padding:38px 0}.footer{display:flex;j
     try{
       const response=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}});
       if(response.ok){
+        window.hlTrack?.('generate_lead');
         form.reset();
         status.className='form-status success';
         status.textContent='Mensagem enviada com sucesso. Obrigado pelo contato — em breve eu retorno para você.';
@@ -81,4 +82,4 @@ footer{background:var(--ink);color:#aebbc2;padding:38px 0}.footer{display:flex;j
   });
 })();
 </script>
-<script>document.getElementById('newsletter-form').addEventListener('submit',async function(e){e.preventDefault();const b=this.querySelector('button'),s=this.querySelector('[role=status]');b.disabled=true;s.textContent='Enviando…';try{const r=await fetch(this.action,{method:'POST',body:new FormData(this),headers:{Accept:'application/json'}});if(!r.ok)throw Error();this.reset();s.textContent='Pré-inscrição recebida! Obrigado pelo interesse na Lagares List.';}catch(e){s.textContent='Não foi possível concluir o cadastro. Tente novamente.';}finally{b.disabled=false;}});</script></body></html>
+<script>document.getElementById('newsletter-form').addEventListener('submit',async function(e){e.preventDefault();const b=this.querySelector('button'),s=this.querySelector('[role=status]');b.disabled=true;s.textContent='Enviando…';try{const r=await fetch(this.action,{method:'POST',body:new FormData(this),headers:{Accept:'application/json'}});if(!r.ok)throw Error();window.hlTrack?.('newsletter_signup');this.reset();s.textContent='Pré-inscrição recebida! Obrigado pelo interesse na Lagares List.';}catch(e){s.textContent='Não foi possível concluir o cadastro. Tente novamente.';}finally{b.disabled=false;}});</script></body></html>
