@@ -1,3 +1,17 @@
+# Public content is available to search crawlers, including AI search.
 User-agent: *
 Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
 Sitemap: https://hugolagares.com/sitemap.xml
