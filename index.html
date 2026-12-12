@@ -32,12 +32,67 @@ footer{background:var(--ink);color:#aebbc2;padding:38px 0}.footer{display:flex;j
 @media(max-width:900px){.menu{display:none}.hamb{display:block}.hero-grid,.intro-grid,.manifest-grid,.people-grid,.curation-box,.speak-box,.career-grid,.contact-grid{grid-template-columns:1fr;gap:42px}.hero{min-height:auto}.hero-grid{padding:55px 0}.hero-photo{max-width:520px;transform:none}.photo-caption{left:15px}.insight-grid{grid-template-columns:1fr}.card.big{padding-right:0}.projects-grid{grid-template-columns:1fr}.topics{border-left:0;border-top:1px solid rgba(255,255,255,.2);padding:25px 0 0}.section-top{align-items:start;flex-direction:column}.curation-box,.speak-box{padding:35px 25px}.wrap{width:min(100% - 30px,1160px)}}
 @media(max-width:560px){.hero h1{font-size:3.2rem}.hero-copy{font-size:1rem}.hero-note{flex-wrap:wrap}.hero-note span{display:none}.intro,.insights,.projects,.speaking{padding:75px 0}.manifest,.people,.contact{padding:75px 0}.footer{flex-direction:column;align-items:flex-start}}
 @media(max-width:900px){.menu.open{display:flex;position:absolute;top:74px;left:0;right:0;background:var(--paper);padding:20px;flex-direction:column;align-items:flex-start}} section[id]{scroll-margin-top:90px}.menu .nav-newsletter{background:#b88746;color:#10202e;padding:9px 15px;border-radius:999px;white-space:nowrap;font-weight:700}.menu .nav-newsletter:hover{background:#d4a66a;color:#10202e}.menu .nav-newsletter:focus-visible{outline:2px solid var(--ink);outline-offset:3px}.menu .nav-cta{white-space:nowrap}@media(min-width:901px) and (max-width:1200px){.menu{gap:12px;font-size:.78rem}.menu .nav-newsletter,.menu .nav-cta{padding:8px 10px}}@media(max-width:900px){.menu.open{max-height:calc(100dvh - 74px);overflow:auto}}</style>
-<script defer src="/analytics.js"></script></head>
+<script defer src="/analytics.js"></script><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://hugolagares.com/#hugo-lagares",
+      "name": "Hugo Lagares",
+      "url": "https://hugolagares.com/",
+      "image": "https://hugolagares.com/hugo-lagares.jpeg",
+      "jobTitle": "Head de Novos Negócios",
+      "description": "Executivo, empreendedor e palestrante com mais de duas décadas de experiência no turismo.",
+      "sameAs": [
+        "https://www.instagram.com/hlagares/",
+        "https://www.linkedin.com/in/hugolagares"
+      ],
+      "knowsAbout": [
+        "Turismo",
+        "Agências de viagens",
+        "Negócios no turismo",
+        "Vendas",
+        "Liderança",
+        "Inteligência artificial no turismo",
+        "Marketing turístico"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://hugolagares.com/#website",
+      "url": "https://hugolagares.com/",
+      "name": "Hugo Lagares | Viagens & Negócios",
+      "inLanguage": "pt-BR",
+      "publisher": {
+        "@id": "https://hugolagares.com/#hugo-lagares"
+      }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://hugolagares.com/#webpage",
+      "url": "https://hugolagares.com/",
+      "name": "Hugo Lagares | Viagens & Negócios",
+      "isPartOf": {
+        "@id": "https://hugolagares.com/#website"
+      },
+      "inLanguage": "pt-BR",
+      "mainEntity": {
+        "@id": "https://hugolagares.com/#hugo-lagares"
+      }
+    }
+  ]
+}</script>
+<meta property="og:image" content="https://hugolagares.com/hugo-lagares.jpeg">
+<meta property="og:image:alt" content="Hugo Lagares">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Hugo Lagares | Viagens &amp; Negócios">
+<meta name="twitter:card" content="summary_large_image">
+</head>
 <body>
 <header><div class="wrap nav"><a class="brand" href="#top"><span class="mark">HL</span><span><strong>Hugo Lagares</strong><small>Viagens & Negócios</small></span></a><nav class="menu"><a href="/artigos/">Artigos &amp; Insights</a><a href="#pessoas">Pessoas</a><a href="#projetos">Projetos</a><a href="#trajetoria">Trajetória</a><a href="#palestras">Palestras</a><a class="nav-newsletter" href="#lagares-list">Lagares List</a><a class="nav-cta" href="#contato">Vamos conversar</a></nav><button class="hamb" onclick="document.querySelector('.menu').classList.toggle('open')" aria-label="Abrir menu">☰</button></div></header>
 <main id="top">
 <section class="hero"><div class="wrap hero-grid"><div><span class="eyebrow">Turismo · Negócios · Novas ideias</span><h1>Eu observo.<br><em>Eu conecto.</em><br>Eu construo.</h1><p class="hero-copy">Um olhar de dentro sobre turismo, negócios, pessoas e as ideias que podem transformar o próximo capítulo do mercado de viagens.</p><div class="hero-note"><b>Mais de duas décadas no turismo</b><span></span><b>Executivo</b><span></span><b>Empreendedor</b><span></span><b>Palestrante</b></div><div class="hero-actions"><a class="btn btn-dark" href="#pensamentos">O que estou pensando ↓</a><a class="btn btn-ghost" href="#contato">Vamos conversar</a></div></div><div class="hero-photo"><img src="hugo-lagares.jpeg" alt="Hugo Lagares"><div class="photo-caption"><b>Viagens & Negócios</b>Ideias, experiências e conexões para quem vive o turismo por dentro.</div></div></div></section>
-<section class="intro"><div class="wrap intro-grid"><div><span class="eyebrow">Sobre mim</span><h2>Mais do que contar o que aconteceu.</h2></div><div class="intro-text"><p>Depois de mais de duas décadas trabalhando no turismo, aprendi que os melhores insights raramente estão apenas nos relatórios. Eles aparecem nas conversas, nos bastidores, nas viagens, nos hotéis, nas agências e nas decisões que ninguém vê.</p><p>Este espaço nasceu para compartilhar esse repertório — sem a formalidade de um currículo e sem a distância de um portal de notícias.</p><p class="signature">“Quero conversar sobre o que está acontecendo — e sobre o que pode acontecer.”</p></div></div></section>
+<section class="intro"><div class="wrap intro-grid"><div><span class="eyebrow">Sobre mim</span><h2>Mais do que contar o que aconteceu.</h2></div><div class="intro-text"><p>Sou Hugo Lagares, executivo, empreendedor e palestrante no setor de turismo. Depois de mais de duas décadas trabalhando no turismo, aprendi que os melhores insights raramente estão apenas nos relatórios. Eles aparecem nas conversas, nos bastidores, nas viagens, nos hotéis, nas agências e nas decisões que ninguém vê.</p><p>Este espaço nasceu para compartilhar esse repertório — sem a formalidade de um currículo e sem a distância de um portal de notícias.</p><p class="signature">“Quero conversar sobre o que está acontecendo — e sobre o que pode acontecer.”</p></div></div></section>
 <section class="manifest"><div class="wrap manifest-grid"><div><span class="eyebrow">Minha perspectiva</span><h2>O turismo muda.<br>A gente precisa<br>mudar junto.</h2></div><div class="manifest-copy">Eu acredito em um turismo construído por <em>pessoas curiosas</em>, negócios que entendem seu tempo e experiências que deixam algo além de uma fotografia. <br><br>Por isso, gosto de estar perto de quem está <em>experimentando, questionando e construindo</em>.</div></div></section>
 <section class="insights" id="pensamentos"><div class="wrap"><div class="section-top"><div><span class="eyebrow">O que estou pensando</span><h2>Ideias para abrir conversas.</h2><a class="read" href="/artigos/">Ver todos os artigos →</a></div><p>Não quero publicar apenas conteúdo. Quero registrar perguntas, aprendizados e sinais que podem provocar boas conversas no mercado.</p></div><div class="insight-grid"><article class="card big"><span class="tag">Negócios</span><h3>O futuro das agências não será definido apenas pelo preço.</h3><p>O valor do agente está mudando. Atendimento, curadoria, repertório e relacionamento ganham novas dimensões em um mercado cada vez mais digital.</p><a class="read" href="#contato">Continuar conversa →</a></article><article class="card"><span class="tag">Tendência</span><h3>O viajante 60+ e uma oportunidade que merece atenção.</h3><p>Uma população mais longeva está criando novas possibilidades de produto, relacionamento e experiência.</p><a class="read" href="#contato">Quero conversar →</a></article><article class="card"><span class="tag">Tecnologia</span><h3>IA no turismo: ferramenta ou novo jeito de trabalhar?</h3><p>Mais do que automatizar tarefas, a inteligência artificial pode mudar a forma como times comerciais tomam decisões.</p><a class="read" href="#contato">Quero conversar →</a></article></div></div></section>
 <section class="people" id="pessoas"><div class="wrap people-grid"><div><span class="eyebrow">Pessoas</span><h2>As melhores ideias quase sempre começam em uma conversa.</h2><p class="people-lead">Ao longo da carreira, encontrei gente que mudou minha forma de enxergar turismo, negócios e liderança. Quero usar este espaço para compartilhar essas conversas.</p></div><div class="people-list"><div class="person"><div class="person-num">01</div><div><h3>Quem está construindo o próximo turismo</h3><p>Executivos, empreendedores, hoteleiros, agentes e profissionais que estão fazendo perguntas diferentes.</p></div></div><div class="person"><div class="person-num">02</div><div><h3>Conversas que ficam</h3><p>Ideias que surgiram em uma mesa de hotel, em uma feira, em um avião ou em uma reunião.</p></div></div><div class="person"><div class="person-num">03</div><div><h3>Conexões que fazem sentido</h3><p>Porque networking, para mim, nunca foi acumular contatos. É criar relações que tenham significado.</p></div></div></div></div></section>
