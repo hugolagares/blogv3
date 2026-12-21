@@ -7,6 +7,10 @@
 - [Artigos & Insights](https://hugolagares.com/artigos/): publicações editoriais sobre turismo e negócios.
 - [Lagares List](https://hugolagares.com/#lagares-list): lista de lançamento da newsletter.
 
+## Artigos
+- [7 ferramentas de inteligência artificial que podem transformar sua agência de viagens em 2027](https://hugolagares.com/artigos/inteligencia-artificial-agencias-de-viagens/): 15 prompts e exemplos de gestão, vendas e marketing.
+- [O agente de viagens em 2027](https://hugolagares.com/artigos/agente-de-viagens-2027/): conhecimento, curadoria e confiança.
+
 ## Perfis oficiais
 - [LinkedIn](https://www.linkedin.com/in/hugolagares)
 - [Instagram](https://www.instagram.com/hlagares/)
