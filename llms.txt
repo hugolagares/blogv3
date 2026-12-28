@@ -5,10 +5,11 @@
 ## Conteúdo
 - [Página inicial e trajetória](https://hugolagares.com/): apresentação do autor, projetos, palestras e contato.
 - [Artigos & Insights](https://hugolagares.com/artigos/): publicações editoriais sobre turismo e negócios.
-- [Lagares List](https://hugolagares.com/#lagares-list): lista de lançamento da newsletter.
+- [Lagares List](https://hugolagares.com/#lagares-list): newsletter semanal gratuita para agentes de viagens.
 
 ## Lagares List
 - [Arquivo de edições](https://hugolagares.com/lagares-list/): resumos e inscrição gratuita.
+- [Edição 02 — Onde estão as oportunidades de vendas para 2027?](https://hugolagares.com/lagares-list/edicao-02/): resumo de 28/12/2026.
 - [Edição 01 — Como usar IA na agência de viagens em 2027](https://hugolagares.com/lagares-list/edicao-01/): resumo de 21/12/2026.
 
 ## Artigos
